@@ -1,30 +1,40 @@
-# Nader Sa3id
+# Nader Saied Hassan Abd El-Aleem
 
-### Networking · Cloud Computing · IT Infrastructure
+### Communications and Electronics Engineer | Networking | Embedded Systems
 
-I’m building practical skills in networking, cloud computing, and Microsoft system administration. I’m interested in hands-on opportunities and collaborations across networking, embedded systems, and digital design.
+Communications and Electronics Engineer with a technical foundation in networking, IT infrastructure, embedded systems, and digital design. Completed CCNA training and currently building knowledge in cloud computing and Microsoft system administration. Seeking an entry-level opportunity in networking or IT infrastructure.
 
-## About
+## Focus areas
 
-- **Currently learning:** Cloud computing and Microsoft system administration
-- **Core interests:** Networking, IT infrastructure, embedded systems, and digital design
-- **Ask me about:** CCNA, Verilog, and my MIPI I3C graduation project
-- **Graduation project:** ASIC design and FPGA implementation of the MIPI I3C protocol — earned an **A+**
+- **Networking:** TCP/IP, IPv4/IPv6, subnetting, VLANs, trunking, STP, inter-VLAN and static routing, OSPF basics, DHCP, DNS, NAT, ACLs, port security, Cisco CLI, troubleshooting
+- **Digital design:** Verilog, SystemVerilog, VHDL, RTL design, self-checking testbenches
+- **Programming:** C, C++, Python
+- **Tools:** Cisco Packet Tracer, Vivado, ModelSim, MPLAB X IDE, VS Code, Atmel Studio, Proteus, Eagle
 
-## Technologies
+## Selected project
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Verilog](https://img.shields.io/badge/Verilog-4B275F?style=flat-square)
+### ASIC Design and FPGA Implementation of the MIPI I3C Protocol
+Graduation project sponsored by NTI; earned an **A+**.
 
-## GitHub activity
+## Training and experience
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Nader-Sa3id&show_icons=true&hide_border=true&theme=transparent" alt="Nader's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nader-Sa3id&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</p>
+- **Embedded Systems Diploma** — Aug–Sep 2024  
+  Advanced C, data structures, algorithms
+- **IC Design training and internship, National Research Institute of Astronomy and Geophysics (NRIAG)** — Jul 2024  
+  Cadence Virtuoso, Verilog, MOSFET operation, analog circuit design, feedback and compensation. Projects included logic gates, DAC, full adder, amplifiers, counters, clock generator, and an I3C primary controller.
+- **Embedded Systems training, Electric Power Systems Engineering Company** — Jul 2023  
+  Embedded C, data structures, PIC interfacing; seven-segment timer/counter, LCD, motor interrupt control, and relay projects.
+- **Electronics hardware projects, Modern Academy**  
+  Filters, modulation/demodulation, PWM/PAM/PPM, oscillators, and phase shift.
+
+## Education
+
+**Modern Academy for Engineering and Technology**  
+Cumulative grade: **Very Good (2.871)**
+
+## More
+
+- [LinkedIn](https://www.linkedin.com/in/nader-sa3id)
+- **Languages:** Arabic (native), English (very good)
 
 ---
