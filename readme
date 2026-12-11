@@ -1,15 +1,30 @@
-# 💫 About Me:
-🛠️ I’m currently building my skills in networking, cloud computing, and Microsoft system administration  <br>🤝 I’m looking to collaborate on networking, embedded systems, and digital design projects  <br>🧰 I’m looking for hands-on opportunities in networking and IT infrastructure  <br>🌱 I’m currently learning cloud computing and Microsoft system administration  <br>💬 Ask me about CCNA, Verilog, or my MIPI I3C graduation project  <br>⚡ Fun fact: My graduation project earned an A+ and focused on ASIC design and FPGA implementation of the MIPI I3C protocol
+# Nader Sa3id
 
+### Networking · Cloud Computing · IT Infrastructure
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Nader-Sa3id&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Nader-Sa3id&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Nader-Sa3id&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I’m building practical skills in networking, cloud computing, and Microsoft system administration. I’m interested in hands-on opportunities and collaborations across networking, embedded systems, and digital design.
+
+## About
+
+- **Currently learning:** Cloud computing and Microsoft system administration
+- **Core interests:** Networking, IT infrastructure, embedded systems, and digital design
+- **Ask me about:** CCNA, Verilog, and my MIPI I3C graduation project
+- **Graduation project:** ASIC design and FPGA implementation of the MIPI I3C protocol — earned an **A+**
+
+## Technologies
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-4B275F?style=flat-square)
+
+## GitHub activity
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Nader-Sa3id&show_icons=true&hide_border=true&theme=transparent" alt="Nader's GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nader-Sa3id&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Nader-Sa3id&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
